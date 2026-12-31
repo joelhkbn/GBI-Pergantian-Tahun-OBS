@@ -1,0 +1,1975 @@
+{
+  "name": "GBI Pergantian Tahun 2026–2027",
+  "sources": [
+    {
+      "prev_ver": 536936450,
+      "name": "Kamera Firman",
+      "id": "dshow_input",
+      "versioned_id": "dshow_input",
+      "uuid": "d2473ebb-7c89-4051-a8c8-5bdb07274e05",
+      "settings": {
+        "video_device_id": "",
+        "last_video_device_id": "",
+        "active": true,
+        "deactivate_when_not_showing": true,
+        "audio_output_mode": 0
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": true,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 536936450,
+      "name": "HDMI Firman",
+      "id": "dshow_input",
+      "versioned_id": "dshow_input",
+      "uuid": "ed1fe680-6c5e-4493-92d1-f67296a8b54f",
+      "settings": {
+        "video_device_id": "",
+        "last_video_device_id": "",
+        "active": true,
+        "deactivate_when_not_showing": true,
+        "audio_output_mode": 0
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": true,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 536936450,
+      "name": "Opening 2026 • 05:00",
+      "id": "ffmpeg_source",
+      "versioned_id": "ffmpeg_source",
+      "uuid": "45606a2c-1320-4e29-b2bf-1b7324ef8c06",
+      "settings": {
+        "local_file": "__GBI_MEDIA__/Ibadah-Tutup-Tahun-2026.mp4",
+        "is_local_file": true,
+        "looping": false,
+        "restart_on_activate": true,
+        "close_when_inactive": true,
+        "clear_on_media_end": false,
+        "speed_percent": 100
+      },
+      "mixers": 1,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "private_settings": {},
+      "monitoring_type": 0
+    },
+    {
+      "prev_ver": 536936450,
+      "name": "Opening 2027 • 05:00",
+      "id": "ffmpeg_source",
+      "versioned_id": "ffmpeg_source",
+      "uuid": "c75fb4be-3064-4860-b632-a0444cdea217",
+      "settings": {
+        "local_file": "__GBI_MEDIA__/Ibadah-Tahun-Baru-2027.mp4",
+        "is_local_file": true,
+        "looping": false,
+        "restart_on_activate": true,
+        "close_when_inactive": true,
+        "clear_on_media_end": false,
+        "speed_percent": 100
+      },
+      "mixers": 1,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "private_settings": {},
+      "monitoring_type": 0
+    },
+    {
+      "prev_ver": 536936450,
+      "name": "Standby • GBI",
+      "id": "ffmpeg_source",
+      "versioned_id": "ffmpeg_source",
+      "uuid": "6c90202f-072b-4c9e-91ab-078a21148068",
+      "settings": {
+        "local_file": "__GBI_MEDIA__/standby.mp4",
+        "is_local_file": true,
+        "looping": true,
+        "restart_on_activate": true,
+        "close_when_inactive": true,
+        "clear_on_media_end": false,
+        "speed_percent": 100
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": true,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 536936450,
+      "name": "Ending • 1 Januari 2027",
+      "id": "ffmpeg_source",
+      "versioned_id": "ffmpeg_source",
+      "uuid": "467d18e7-b27e-4d13-b36b-abb8353c6435",
+      "settings": {
+        "local_file": "__GBI_MEDIA__/Selamat-Tahun-Baru-2027.mp4",
+        "is_local_file": true,
+        "looping": true,
+        "restart_on_activate": true,
+        "close_when_inactive": true,
+        "clear_on_media_end": false,
+        "speed_percent": 100
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": true,
+      "hotkeys": {},
+      "private_settings": {},
+      "monitoring_type": 0
+    },
+    {
+      "prev_ver": 536936450,
+      "name": "Latar • Pembacaan Firman",
+      "id": "ffmpeg_source",
+      "versioned_id": "ffmpeg_source",
+      "uuid": "0a78fb5a-fc27-430d-9d3a-f834ec30f824",
+      "settings": {
+        "local_file": "__GBI_MEDIA__/firman.mp4",
+        "is_local_file": true,
+        "looping": true,
+        "restart_on_activate": true,
+        "close_when_inactive": true,
+        "clear_on_media_end": false,
+        "speed_percent": 100
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": true,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 536936450,
+      "name": "Logo GBI • Hybrid",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "uuid": "28819079-c52e-479c-846e-5dec6bb3c04a",
+      "settings": {
+        "is_local_file": true,
+        "local_file": "__GBI_MEDIA__/hybrid.html",
+        "width": 256,
+        "height": 256,
+        "fps": 30,
+        "fps_custom": true,
+        "shutdown": true,
+        "restart_when_active": true,
+        "webpage_control_level": 0,
+        "css": "body{margin:0;background:transparent;overflow:hidden}"
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": true,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 536936450,
+      "name": "01A • Tutup Tahun 2026",
+      "id": "scene",
+      "versioned_id": "scene",
+      "uuid": "3a3b228b-6e1f-43d7-8c39-82672d306cae",
+      "settings": {
+        "id_counter": 1,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Opening 2026 • 05:00",
+            "source_uuid": "45606a2c-1320-4e29-b2bf-1b7324ef8c06",
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 1,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "group_item_backup": false,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "pos_rel": {
+              "x": -1.7777777777777777,
+              "y": -1
+            },
+            "bounds_rel": {
+              "x": 3.5555555555555554,
+              "y": 2
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "id": 1
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "private_settings": {},
+      "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e"
+    },
+    {
+      "prev_ver": 536936450,
+      "name": "01B • Tahun Baru 2027",
+      "id": "scene",
+      "versioned_id": "scene",
+      "uuid": "cc5bd143-f049-4a5f-bc89-18bb35756a96",
+      "settings": {
+        "id_counter": 1,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Opening 2027 • 05:00",
+            "source_uuid": "c75fb4be-3064-4860-b632-a0444cdea217",
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 1,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "group_item_backup": false,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "pos_rel": {
+              "x": -1.7777777777777777,
+              "y": -1
+            },
+            "bounds_rel": {
+              "x": 3.5555555555555554,
+              "y": 2
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "id": 1
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "private_settings": {},
+      "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e"
+    },
+    {
+      "prev_ver": 536936450,
+      "name": "02 • Kamera Saja",
+      "id": "scene",
+      "versioned_id": "scene",
+      "uuid": "3cf1b1fd-d9c1-4e65-8f14-f7d0a7ad1517",
+      "settings": {
+        "id_counter": 3,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Standby • GBI",
+            "source_uuid": "6c90202f-072b-4c9e-91ab-078a21148068",
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 1,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "group_item_backup": false,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "pos_rel": {
+              "x": -1.7777777777777777,
+              "y": -1
+            },
+            "bounds_rel": {
+              "x": 3.5555555555555554,
+              "y": 2
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "id": 1
+          },
+          {
+            "name": "Kamera Firman",
+            "source_uuid": "d2473ebb-7c89-4051-a8c8-5bdb07274e05",
+            "visible": false,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 3,
+            "bounds_align": 0,
+            "bounds_crop": true,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "group_item_backup": false,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "pos_rel": {
+              "x": -1.7777777777777777,
+              "y": -1
+            },
+            "bounds_rel": {
+              "x": 3.5555555555555554,
+              "y": 2
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "id": 2
+          },
+          {
+            "name": "Logo GBI • Hybrid",
+            "source_uuid": "28819079-c52e-479c-846e-5dec6bb3c04a",
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 1,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "group_item_backup": false,
+            "pos": {
+              "x": 61,
+              "y": 34
+            },
+            "bounds": {
+              "x": 188,
+              "y": 188
+            },
+            "pos_rel": {
+              "x": -1.6648148148148147,
+              "y": -0.937037037037037
+            },
+            "bounds_rel": {
+              "x": 0.34814814814814815,
+              "y": 0.34814814814814815
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "id": 3
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "private_settings": {},
+      "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e"
+    },
+    {
+      "prev_ver": 536936450,
+      "name": "Elliptic Ribbon • Kamera",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "uuid": "85e7b70b-7dd6-44ed-9636-c04cefbbb9e9",
+      "settings": {
+        "is_local_file": true,
+        "local_file": "__GBI_MEDIA__/lower.html",
+        "width": 900,
+        "height": 220,
+        "fps": 30,
+        "fps_custom": true,
+        "shutdown": true,
+        "restart_when_active": true,
+        "webpage_control_level": 0,
+        "css": "body{margin:0;background:transparent;overflow:hidden}"
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": true,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 536936450,
+      "name": "Nama • Kamera",
+      "id": "text_gdiplus",
+      "versioned_id": "text_gdiplus_v3",
+      "uuid": "de2fcbb5-eea7-48e3-8140-b4652530a44d",
+      "settings": {
+        "text": "Pelayan Ibadah",
+        "read_from_file": false,
+        "font": {
+          "face": "Segoe UI",
+          "size": 59,
+          "flags": 1,
+          "style": "Bold"
+        },
+        "color": 15464703,
+        "opacity": 100,
+        "align": "left",
+        "valign": "center"
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 536936450,
+      "name": "Jabatan • Kamera",
+      "id": "text_gdiplus",
+      "versioned_id": "text_gdiplus_v3",
+      "uuid": "d1691235-8214-41cc-a60c-e21240491ced",
+      "settings": {
+        "text": "GBI Anggur Baru Bitung",
+        "read_from_file": false,
+        "font": {
+          "face": "Segoe UI",
+          "size": 37,
+          "flags": 1,
+          "style": "Bold"
+        },
+        "color": 9231103,
+        "opacity": 100,
+        "align": "left",
+        "valign": "center"
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 536936450,
+      "name": "03 • Kamera dan Nama",
+      "id": "scene",
+      "versioned_id": "scene",
+      "uuid": "d20b1781-15b1-461a-a91b-00c0f18e1755",
+      "settings": {
+        "id_counter": 4,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Standby • GBI",
+            "source_uuid": "6c90202f-072b-4c9e-91ab-078a21148068",
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 1,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "group_item_backup": false,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "pos_rel": {
+              "x": -1.7777777777777777,
+              "y": -1
+            },
+            "bounds_rel": {
+              "x": 3.5555555555555554,
+              "y": 2
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "id": 1
+          },
+          {
+            "name": "Kamera Firman",
+            "source_uuid": "d2473ebb-7c89-4051-a8c8-5bdb07274e05",
+            "visible": false,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 3,
+            "bounds_align": 0,
+            "bounds_crop": true,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "group_item_backup": false,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "pos_rel": {
+              "x": -1.7777777777777777,
+              "y": -1
+            },
+            "bounds_rel": {
+              "x": 3.5555555555555554,
+              "y": 2
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "id": 2
+          },
+          {
+            "name": "Logo GBI • Hybrid",
+            "source_uuid": "28819079-c52e-479c-846e-5dec6bb3c04a",
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 1,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "group_item_backup": false,
+            "pos": {
+              "x": 61,
+              "y": 34
+            },
+            "bounds": {
+              "x": 188,
+              "y": 188
+            },
+            "pos_rel": {
+              "x": -1.6648148148148147,
+              "y": -0.937037037037037
+            },
+            "bounds_rel": {
+              "x": 0.34814814814814815,
+              "y": 0.34814814814814815
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "id": 3
+          },
+          {
+            "name": "Lower Third • Kamera",
+            "source_uuid": "e8680893-43c4-43f9-9a23-2b906d521de8",
+            "visible": false,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "group_item_backup": false,
+            "pos": {
+              "x": 76,
+              "y": 778
+            },
+            "bounds": {
+              "x": 900,
+              "y": 220
+            },
+            "pos_rel": {
+              "x": -1.637037037037037,
+              "y": 0.44074074074074077
+            },
+            "bounds_rel": {
+              "x": 1.6666666666666667,
+              "y": 0.4074074074074074
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "id": "fade_transition",
+              "name": "Fade",
+              "duration": 480,
+              "transition": {}
+            },
+            "hide_transition": {
+              "id": "fade_transition",
+              "name": "Fade",
+              "duration": 480,
+              "transition": {}
+            },
+            "private_settings": {},
+            "id": 4
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "private_settings": {},
+      "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e"
+    },
+    {
+      "prev_ver": 536936450,
+      "name": "Elliptic Ribbon • Firman",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "uuid": "7da9395d-371d-4d5d-b029-ad648b2854e8",
+      "settings": {
+        "is_local_file": true,
+        "local_file": "__GBI_MEDIA__/lower.html",
+        "width": 900,
+        "height": 220,
+        "fps": 30,
+        "fps_custom": true,
+        "shutdown": true,
+        "restart_when_active": true,
+        "webpage_control_level": 0,
+        "css": "body{margin:0;background:transparent;overflow:hidden}"
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": true,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 536936450,
+      "name": "Nama • Firman",
+      "id": "text_gdiplus",
+      "versioned_id": "text_gdiplus_v3",
+      "uuid": "14c61b77-628d-47f8-8265-b3e705fd976b",
+      "settings": {
+        "text": "Pelayan Firman",
+        "read_from_file": false,
+        "font": {
+          "face": "Segoe UI",
+          "size": 59,
+          "flags": 1,
+          "style": "Bold"
+        },
+        "color": 15464703,
+        "opacity": 100,
+        "align": "left",
+        "valign": "center"
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 536936450,
+      "name": "Jabatan • Firman",
+      "id": "text_gdiplus",
+      "versioned_id": "text_gdiplus_v3",
+      "uuid": "0a2734cc-42de-4aee-81d5-d00dcf7b5497",
+      "settings": {
+        "text": "GBI Anggur Baru Bitung",
+        "read_from_file": false,
+        "font": {
+          "face": "Segoe UI",
+          "size": 37,
+          "flags": 1,
+          "style": "Bold"
+        },
+        "color": 9231103,
+        "opacity": 100,
+        "align": "left",
+        "valign": "center"
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 536936450,
+      "name": "04 • Pembacaan Firman",
+      "id": "scene",
+      "versioned_id": "scene",
+      "uuid": "f6df63c0-f40e-4ab6-8675-e6b02221e3ab",
+      "settings": {
+        "id_counter": 4,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Latar • Pembacaan Firman",
+            "source_uuid": "0a78fb5a-fc27-430d-9d3a-f834ec30f824",
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 1,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "group_item_backup": false,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "pos_rel": {
+              "x": -1.7777777777777777,
+              "y": -1
+            },
+            "bounds_rel": {
+              "x": 3.5555555555555554,
+              "y": 2
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "id": 1
+          },
+          {
+            "name": "HDMI Firman",
+            "source_uuid": "ed1fe680-6c5e-4493-92d1-f67296a8b54f",
+            "visible": false,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "group_item_backup": false,
+            "pos": {
+              "x": 96,
+              "y": 230
+            },
+            "bounds": {
+              "x": 1232,
+              "y": 693
+            },
+            "pos_rel": {
+              "x": -1.6,
+              "y": -0.5740740740740741
+            },
+            "bounds_rel": {
+              "x": 2.2814814814814817,
+              "y": 1.2833333333333334
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "id": 2
+          },
+          {
+            "name": "Kamera Firman",
+            "source_uuid": "d2473ebb-7c89-4051-a8c8-5bdb07274e05",
+            "visible": false,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 3,
+            "bounds_align": 0,
+            "bounds_crop": true,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "group_item_backup": false,
+            "pos": {
+              "x": 1360,
+              "y": 230
+            },
+            "bounds": {
+              "x": 464,
+              "y": 693
+            },
+            "pos_rel": {
+              "x": 0.7407407407407407,
+              "y": -0.5740740740740741
+            },
+            "bounds_rel": {
+              "x": 0.8592592592592593,
+              "y": 1.2833333333333334
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "id": 3
+          },
+          {
+            "name": "Lower Third • Firman",
+            "source_uuid": "b0f2356f-37d6-482d-b016-b4ee8b8a633d",
+            "visible": false,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 1,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "group_item_backup": false,
+            "pos": {
+              "x": 78,
+              "y": 915
+            },
+            "bounds": {
+              "x": 639,
+              "y": 156
+            },
+            "pos_rel": {
+              "x": -1.6333333333333333,
+              "y": 0.6944444444444444
+            },
+            "bounds_rel": {
+              "x": 1.1833333333333333,
+              "y": 0.28888888888888886
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "id": "fade_transition",
+              "name": "Fade",
+              "duration": 480,
+              "transition": {}
+            },
+            "hide_transition": {
+              "id": "fade_transition",
+              "name": "Fade",
+              "duration": 480,
+              "transition": {}
+            },
+            "private_settings": {},
+            "id": 4
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "private_settings": {},
+      "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e"
+    },
+    {
+      "prev_ver": 536936450,
+      "name": "05 • Firman Layar Penuh",
+      "id": "scene",
+      "versioned_id": "scene",
+      "uuid": "a908607b-c807-43c6-ab1c-023434e920c6",
+      "settings": {
+        "id_counter": 2,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Standby • GBI",
+            "source_uuid": "6c90202f-072b-4c9e-91ab-078a21148068",
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 1,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "group_item_backup": false,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "pos_rel": {
+              "x": -1.7777777777777777,
+              "y": -1
+            },
+            "bounds_rel": {
+              "x": 3.5555555555555554,
+              "y": 2
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "id": 1
+          },
+          {
+            "name": "HDMI Firman",
+            "source_uuid": "ed1fe680-6c5e-4493-92d1-f67296a8b54f",
+            "visible": false,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "group_item_backup": false,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "pos_rel": {
+              "x": -1.7777777777777777,
+              "y": -1
+            },
+            "bounds_rel": {
+              "x": 3.5555555555555554,
+              "y": 2
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "id": 2
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "private_settings": {},
+      "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e"
+    },
+    {
+      "prev_ver": 536936450,
+      "name": "06 • Standby",
+      "id": "scene",
+      "versioned_id": "scene",
+      "uuid": "a927243e-52ea-4815-94c7-595993bc8c46",
+      "settings": {
+        "id_counter": 2,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Standby • GBI",
+            "source_uuid": "6c90202f-072b-4c9e-91ab-078a21148068",
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 1,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "group_item_backup": false,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "pos_rel": {
+              "x": -1.7777777777777777,
+              "y": -1
+            },
+            "bounds_rel": {
+              "x": 3.5555555555555554,
+              "y": 2
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "id": 1
+          },
+          {
+            "name": "Logo GBI • Hybrid",
+            "source_uuid": "28819079-c52e-479c-846e-5dec6bb3c04a",
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 1,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "group_item_backup": false,
+            "pos": {
+              "x": 61,
+              "y": 34
+            },
+            "bounds": {
+              "x": 188,
+              "y": 188
+            },
+            "pos_rel": {
+              "x": -1.6648148148148147,
+              "y": -0.937037037037037
+            },
+            "bounds_rel": {
+              "x": 0.34814814814814815,
+              "y": 0.34814814814814815
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "id": 2
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "private_settings": {},
+      "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e"
+    },
+    {
+      "prev_ver": 536936450,
+      "name": "07 • Selamat Tahun Baru",
+      "id": "scene",
+      "versioned_id": "scene",
+      "uuid": "b1ef4264-f1a8-40f6-a893-ac441c813372",
+      "settings": {
+        "id_counter": 1,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Ending • 1 Januari 2027",
+            "source_uuid": "467d18e7-b27e-4d13-b36b-abb8353c6435",
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 1,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "group_item_backup": false,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "pos_rel": {
+              "x": -1.7777777777777777,
+              "y": -1
+            },
+            "bounds_rel": {
+              "x": 3.5555555555555554,
+              "y": 2
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "id": 1
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "private_settings": {},
+      "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e"
+    }
+  ],
+  "groups": [
+    {
+      "prev_ver": 536936450,
+      "name": "Lower Third • Kamera",
+      "id": "group",
+      "versioned_id": "group",
+      "uuid": "e8680893-43c4-43f9-9a23-2b906d521de8",
+      "settings": {
+        "id_counter": 3,
+        "custom_size": true,
+        "items": [
+          {
+            "name": "Elliptic Ribbon • Kamera",
+            "source_uuid": "85e7b70b-7dd6-44ed-9636-c04cefbbb9e9",
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 1,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "group_item_backup": false,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 900,
+              "y": 220
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "id": 1
+          },
+          {
+            "name": "Nama • Kamera",
+            "source_uuid": "de2fcbb5-eea7-48e3-8140-b4652530a44d",
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 6,
+            "bounds_align": 1,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "group_item_backup": false,
+            "pos": {
+              "x": 234,
+              "y": 39
+            },
+            "bounds": {
+              "x": 559,
+              "y": 76
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "id": 2
+          },
+          {
+            "name": "Jabatan • Kamera",
+            "source_uuid": "d1691235-8214-41cc-a60c-e21240491ced",
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 6,
+            "bounds_align": 1,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "group_item_backup": false,
+            "pos": {
+              "x": 234,
+              "y": 114
+            },
+            "bounds": {
+              "x": 559,
+              "y": 50
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "id": 3
+          }
+        ],
+        "cx": 900,
+        "cy": 220
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 536936450,
+      "name": "Lower Third • Firman",
+      "id": "group",
+      "versioned_id": "group",
+      "uuid": "b0f2356f-37d6-482d-b016-b4ee8b8a633d",
+      "settings": {
+        "id_counter": 3,
+        "custom_size": true,
+        "items": [
+          {
+            "name": "Elliptic Ribbon • Firman",
+            "source_uuid": "7da9395d-371d-4d5d-b029-ad648b2854e8",
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 1,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "group_item_backup": false,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 900,
+              "y": 220
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "id": 1
+          },
+          {
+            "name": "Nama • Firman",
+            "source_uuid": "14c61b77-628d-47f8-8265-b3e705fd976b",
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 6,
+            "bounds_align": 1,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "group_item_backup": false,
+            "pos": {
+              "x": 234,
+              "y": 39
+            },
+            "bounds": {
+              "x": 559,
+              "y": 76
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "id": 2
+          },
+          {
+            "name": "Jabatan • Firman",
+            "source_uuid": "0a2734cc-42de-4aee-81d5-d00dcf7b5497",
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 6,
+            "bounds_align": 1,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "group_item_backup": false,
+            "pos": {
+              "x": 234,
+              "y": 114
+            },
+            "bounds": {
+              "x": 559,
+              "y": 50
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "id": 3
+          }
+        ],
+        "cx": 900,
+        "cy": 220
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "private_settings": {}
+    }
+  ],
+  "scene_order": [
+    {
+      "name": "01A • Tutup Tahun 2026"
+    },
+    {
+      "name": "01B • Tahun Baru 2027"
+    },
+    {
+      "name": "02 • Kamera Saja"
+    },
+    {
+      "name": "03 • Kamera dan Nama"
+    },
+    {
+      "name": "04 • Pembacaan Firman"
+    },
+    {
+      "name": "05 • Firman Layar Penuh"
+    },
+    {
+      "name": "06 • Standby"
+    },
+    {
+      "name": "07 • Selamat Tahun Baru"
+    }
+  ],
+  "current_scene": "06 • Standby",
+  "current_program_scene": "06 • Standby",
+  "canvases": [],
+  "current_transition": "Geser",
+  "transition_duration": 650,
+  "transitions": [
+    {
+      "name": "Geser",
+      "id": "gbi_geser",
+      "settings": {}
+    },
+    {
+      "name": "Lengkung",
+      "id": "gbi_lengkung",
+      "settings": {}
+    },
+    {
+      "name": "Pita Emas",
+      "id": "gbi_pita",
+      "settings": {}
+    },
+    {
+      "name": "Iris",
+      "id": "gbi_iris",
+      "settings": {}
+    }
+  ],
+  "quick_transitions": [
+    {
+      "name": "Geser",
+      "duration": 650,
+      "id": 1,
+      "hotkeys": [],
+      "fade_to_black": false
+    },
+    {
+      "name": "Lengkung",
+      "duration": 820,
+      "id": 2,
+      "hotkeys": [],
+      "fade_to_black": false
+    },
+    {
+      "name": "Pita Emas",
+      "duration": 920,
+      "id": 3,
+      "hotkeys": [],
+      "fade_to_black": false
+    },
+    {
+      "name": "Iris",
+      "duration": 860,
+      "id": 4,
+      "hotkeys": [],
+      "fade_to_black": false
+    }
+  ],
+  "saved_projectors": [],
+  "preview_locked": false,
+  "scaling_enabled": false,
+  "scaling_level": -17,
+  "scaling_off_x": 0,
+  "scaling_off_y": 0,
+  "virtual-camera": {
+    "type2": 3
+  },
+  "modules": {},
+  "resolution": {
+    "x": 1920,
+    "y": 1080
+  },
+  "version": 2
+}

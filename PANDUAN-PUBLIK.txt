@@ -1,0 +1,67 @@
+PANDUAN PUBLIK — GBI JEMAAT ANGGUR BARU BITUNG
+PERGANTIAN TAHUN 2026–2027  /  OBS Studio Windows x64
+Versi paket publik 1.1.0: koleksi 8 scene + overlay, TANPA media jemaat
+dan TANPA plugin DLL.
+
+APA YANG DIKEMBALIKAN PAKET PUBLIK
+• Satu koleksi scene OBS bernama "GBI Pergantian Tahun 2026–2027":
+  01A, 01B, 02, 03, 04, 05, 06, 07 (delapan scene, urutan dan nama sama
+  dengan paket internal), lower third (Text GDI+), dan overlay pita.
+• Overlay lower.html selalu terpasang (berkas kode, bukan media jemaat).
+• Media video/audio/logo jemaat TIDAK disertakan karena hak milik jemaat.
+  Sumber yang berkasnya belum disiapkan diganti sumber gambar (image_source)
+  yang sah: placeholder.png ("MEDIA BELUM DIPASANG") untuk video, dan
+  transparent.png untuk logo. Nama, uuid, dan item scene tetap utuh,
+  jadi begitu berkas aslinya disiapkan sumber dapat ditukar kembali.
+• Plugin transisi gbi-gerak TIDAK dibundel dan TIDAK dipasang otomatis.
+  Keempat transisi cepat selalu memakai Fade bawaan OBS dengan durasi
+  senada (Geser 650, Lengkung 820, Pita Emas 920, Iris 860 ms).
+  Struktur koleksi delapan scene tetap utuh.
+  Sumber GPL-2.0-or-later plugin (gerak.cpp dkk, tanpa biner) ada di
+  Sumber-Plugin/ bersama COPYING dan SUMBER.md untuk dibangun manual
+  terhadap OBS 32.1.2 x64 bila operator menginginkannya.
+
+CARA PASANG
+1. Pasang OBS Studio Windows x64 (struktur folder standar). Pemasang
+   memeriksa struktur (obs64.exe PE x64, pustaka inti x64, obs-plugins),
+   BUKAN nomor versi. Diuji pada fixture resmi OBS 28.1.2 dan 33.1.0
+   (hanya instalasi koleksi; UI/runtime OBS tidak diuji di sini).
+2. Buka OBS sekali, tutup sepenuhnya.
+3. Jalankan Pasang.cmd (atau Pasang-GBI-Publik.exe) dan konfirmasi.
+   Tanpa argumen, media final diletakkan di
+   %LOCALAPPDATA%\GBI\Pergantian-Tahun-2026-2027\Media.
+   Mode portabel: Pasang.cmd --portable --obs-root "D:\Aplikasi\OBS"
+   (media di dalam folder OBS\GBI).
+4. Media opsional: siapkan berkas dengan nama persis di bawah ini di
+   folder "Media" sebelah pemasang, atau berikan
+   Pasang.cmd --media-root "D:\MediaSaya". Hanya nama dalam daftar ini
+   yang disalin; berkas lain diabaikan dan berkas inti tidak ditimpa.
+
+   Nama berkas yang diharapkan            Scene          Sumber
+   Ibadah-Tutup-Tahun-2026.mp4            01A            Opening 2026 • 05:00
+   Ibadah-Tahun-Baru-2027.mp4             01B            Opening 2027 • 05:00
+   standby.mp4                            06             Standby • GBI
+   Selamat-Tahun-Baru-2027.mp4            07             Ending • 1 Januari 2027
+   firman.mp4                             05             Latar • Pembacaan Firman
+   hybrid.html + hybrid.webp              06, 02-04      Logo GBI • Hybrid
+
+   Berkas yang belum ada tetap placeholder; suara jemaat diputar lewat
+   mixer OBS setempat, bukan dari paket ini.
+5. Pasang ulang pada komputer yang sudah terpasang tidak menimpa: koleksi
+   bernama sama, berkas media lama, dan berkas inti ditolak/dilewati.
+
+DIAGNOSA
+• Pasang.cmd --check [--obs-root "..."] [--portable] memeriksa tanpa
+  menulis apa pun dan tanpa membaca AppData: lokasi OBS, versi, struktur
+  PE x64, status media, tabrakan koleksi (mode portabel), dan OBS yang
+  masih berjalan.
+• Semua langkah dicatat ke pasang-publik.log di sebelah pemasang.
+• Mode --quiet tidak menampilkan jendela; hasil tetap di berkas log.
+
+KEAMANAN DAN BATAS
+• Paket publik tidak memuat video, audio, logo, DLL, atau data jemaat —
+  baik di ZIP maupun di resource EXE.
+• Pemasang tidak membaca/mengubah profil, stream key, atau setelan lain;
+  hanya menambah satu berkas koleksi baru dan folder media.
+• Uji ulang pada PC tujuan sebelum siaran; dukungan perangkat keras
+  (kamera, HDMI, mixer) dan tampilan UI OBS diuji terpisah di lokasi.

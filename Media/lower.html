@@ -1,0 +1,35 @@
+<!doctype html><meta charset="utf-8"><style>html,body{margin:0;background:transparent;overflow:hidden}</style><canvas width=900 height=220></canvas>
+<script>
+const c=document.querySelector('canvas').getContext('2d');
+const halus=v=>{v=Math.max(0,Math.min(v,1));return v*v*(3-2*v)};
+function tinta(ctx, w) {
+    const grad = ctx.createLinearGradient(0, 0, w, 0);
+    grad.addColorStop(0, '#04172e');
+    grad.addColorStop(0.5, '#134971');
+    grad.addColorStop(1, '#072440');
+    return grad;
+}
+function pita(c,t){
+ const x=28,y=29,w=830,h=162,a=halus(t/.35);
+ c.save(); c.translate(x,y);c.globalAlpha*=a;
+ const right=196+(w-196)*halus(t/.46);
+ c.fillStyle=tinta(c,w);
+ c.shadowColor='#03112c99';c.shadowBlur=29;c.shadowOffsetY=10;
+ c.beginPath();c.roundRect(0,0,right,h,h/2);c.fill();c.shadowColor='transparent';
+ const gr=c.createLinearGradient(0,0,w,0);gr.addColorStop(0,'#ffe5a1');gr.addColorStop(.4,'#b06934');gr.addColorStop(.82,'#ffc668');gr.addColorStop(1,'#fff4d7');
+ c.strokeStyle=gr;c.lineWidth=2;c.stroke();
+ c.save();c.clip();let u=t*215%1920-250;
+ const gl=c.createLinearGradient(u,0,u+203,86);gl.addColorStop(0,'#ffe1a100');gl.addColorStop(.55,'#ffe1a118');gl.addColorStop(1,'#ffe1a100');c.fillStyle=gl;c.fillRect(0,0,w,h);
+ c.save();c.translate(102,81);c.strokeStyle='#f5cb80';c.lineWidth=1.9;
+ for(const k of [-1,1]){
+  c.save();c.rotate(k*(.39+.05*Math.sin(t)));c.beginPath();c.ellipse(0,0,77,39,0,0,2*Math.PI);c.stroke();
+  c.beginPath();c.arc(77*Math.cos(1.75*t*k),39*Math.sin(1.75*t*k),4,0,Math.PI*2);c.fillStyle='#fff4cd';c.shadowBlur=12;c.shadowColor='#ffc559';c.fill();c.restore();
+ }
+ c.fillStyle=gr;c.shadowBlur=12;c.shadowColor='#ffcc6e7f';
+ c.beginPath();c.moveTo(0,-31);c.quadraticCurveTo(3,-4,23,0);c.quadraticCurveTo(3,4,0,31);c.quadraticCurveTo(-3,4,-23,0);c.quadraticCurveTo(-3,-4,0,-31);c.fill();c.restore();
+ c.restore();c.restore();
+}
+let start=performance.now();
+function draw(){c.clearRect(0,0,900,220);pita(c,(performance.now()-start)/1000);requestAnimationFrame(draw)}
+draw();
+</script>
